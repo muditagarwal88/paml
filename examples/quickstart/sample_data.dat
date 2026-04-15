@@ -1,0 +1,28 @@
+# Quickstart Example File
+# This file contains both the control parameters and the dataset
+# for a simple analysis.
+
+[CONTROL]
+# This section defines the analysis parameters.
+# It tells the tool what to do with the data below.
+
+# Specify the model to fit to the data.
+MODEL = linear_regression
+
+# Define which columns from the data section to use.
+# Columns are 1-indexed.
+INDEPENDENT_VARIABLE_COLUMN = 1
+DEPENDENT_VARIABLE_COLUMN = 2
+
+# Where to save the results.
+OUTPUT_FILE = results.txt
+
+
+[DATA]
+# This section contains the raw data for the analysis.
+# x_value  y_value
+1.0        3.1
+2.0        4.9
+3.0        7.2
+4.0        8.8
+5.0        11.3

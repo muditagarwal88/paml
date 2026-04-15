@@ -1,0 +1,23 @@
+# This is a control file for the quick start example.
+# It tells the system where to find the data, how to interpret it,
+# and what model to train.
+
+[data]
+# Path to the input data file.
+# It should be a CSV with user, item, and rating columns.
+file = data.csv
+
+[columns]
+# Map the column names from your CSV to the roles the system understands.
+user = user_id
+item = item_id
+rating = rating
+
+[model]
+# Specify the model to train.
+# 'BasicMF' is a simple matrix factorization model, great for getting started.
+name = BasicMF
+
+[output]
+# Where to save the generated predictions.
+file = predictions.csv
